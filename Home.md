@@ -7,7 +7,7 @@ The project is mainly designed and developed by Yingchu. And thank Dr.Teresa Vid
 
 # Table of Contents
 
->Project Goals
+>[Project Goals](https://github.com/Yngchu/rs2_project/wiki/Project-goals)
 >
 >Week08--Train the YOLO object detector & YOLO-detector
 >
