@@ -9,12 +9,12 @@ The project is mainly designed and developed by Yingchu. And thank Dr.Teresa Vid
 
 >[Project Goals](https://github.com/Yngchu/rs2_project/wiki/Project-goals)
 >
->Week08--Train the YOLO object detector & YOLO-detector
+>[Week08--Train the YOLO object detector & YOLO-detector](https://github.com/Yngchu/rs2_project/wiki/Week08--Train-the-YOLO-object-detector-&-YOLO-detector)
 >
->Week09--Convert image pose to ground pose
+>[Week09--Convert image pose to ground pose >](https://github.com/Yngchu/rs2_project/wiki/Week09--Convert-image-pose-to-ground-pose)
 >
->Week10--Create train data for LSTM
+>[Week10--Create train data for LSTM](https://github.com/Yngchu/rs2_project/wiki/Week10--Create-train-data-for-LSTM)
 >
->Week11--Train LSTM model 
+>[Week11--Train LSTM model ](https://github.com/Yngchu/rs2_project/wiki/Week11--Train-LSTM-model)
 >
->Week12--Plan path for overtaking 
+>[Week12--Plan path for overtaking ](https://github.com/Yngchu/rs2_project/wiki/Week12--Plan-path-for-overtaking)
