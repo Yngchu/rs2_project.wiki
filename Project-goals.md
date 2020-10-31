@@ -6,5 +6,5 @@
 >1.  Detect the Duckiebot B via Duckiebot A camera (Using modified YOLOv3-tiny model)
 >2.  Obtain the relative location of Duckiebot B to Duckie A, covert the Duckiebot B position successfully. 
 >3.  Training two LSTM models to predict the next 5 and 10 trajectories of Duckiebot B.
->4.  Plan a path for Duckiebot A to surpass or avoid
+>4.  Plan a path for Duckiebot A to overtake or avoid
 > 
