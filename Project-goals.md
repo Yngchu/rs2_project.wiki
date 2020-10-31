@@ -8,3 +8,7 @@
 >3.  Training two LSTM models to predict the next 5 and 10 trajectories of Duckiebot B.
 >4.  Plan a path for Duckiebot A to overtake or avoid
 > 
+
+#### rqt_graph
+
+> ![](https://github.com/Yngchu/rs2_project/blob/main/images/rqt_graph%20(2).png)
