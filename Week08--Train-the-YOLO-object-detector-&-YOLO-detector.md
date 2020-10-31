@@ -12,3 +12,5 @@ The CUDA acceleration is abandoned in this project due to the installation probl
 >[yolov3-tiny-duckie-3.cfg](https://github.com/Yngchu/rs2_project/blob/main/src/yolov3-tiny-duckie-3.cfg)
 >
 >The main idea of this method is finding a balance between accuracy and FPS, using this model the detector gained 10.2 fps and 76% accuracy during the testing, which has a higher fps(9 times origin fps) compare with the default [yolov3-tiny-duckie](https://github.com/lasithaya/darknet/blob/master/cfg/yolov3-tiny-duckie.cfg) model. 
+
+the 
