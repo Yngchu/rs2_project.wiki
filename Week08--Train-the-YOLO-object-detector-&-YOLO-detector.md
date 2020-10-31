@@ -13,4 +13,10 @@ The CUDA acceleration is abandoned in this project due to the installation probl
 >
 >The main idea of this method is finding a balance between accuracy and FPS, using this model the detector gained 10.2 fps and 76% accuracy during the testing, which has a higher fps(9 times origin fps) compare with the default [yolov3-tiny-duckie](https://github.com/lasithaya/darknet/blob/master/cfg/yolov3-tiny-duckie.cfg) model. 
 
-the 
+***
+
+#### yolo_detector Node
+
+The node subscribes `CompressedImage` from `/duckiebot01/camera_node/image/compressed` then it will call back process_image function, which will process the input compressed video flow, recognize the target and draw a bounding box on it, and calculate the centroid coordinates.
+
+Furthermore, the node also publishes info_matrix in `In16MultiArray` format to target_coordinates. The matrix include, centroid x and y, bounding box width and height.
