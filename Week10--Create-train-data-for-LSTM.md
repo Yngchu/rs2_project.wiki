@@ -27,3 +27,7 @@ def write_csv(target_x,target_y):
 		data_row = [target_x, target_y]
 		csv_write_a.writerow(data_row)
 ```
+***
+### Plot Data
+The project has collected 6 different groups of data for training, 
+![](https://github.com/Yngchu/rs2_project/blob/main/images/dataset.png)
