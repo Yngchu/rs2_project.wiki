@@ -19,4 +19,4 @@ The CUDA acceleration is abandoned in this project due to the installation probl
 
 The node subscribes `CompressedImage` from `/duckiebot01/camera_node/image/compressed` then it will call back process_image function, which will process the input compressed video flow, recognize the target and draw a bounding box on it, and calculate the centroid coordinates.
 
-Furthermore, the node also publishes info_matrix in `In16MultiArray` format to target_coordinates. The matrix include, centroid x and y, bounding box width and height.
+Furthermore, the node also publishes info_matrix in `In16MultiArray` format to target_coordinates. The matrix includes centroid x and y, bounding box width and height. The completed codes are in the [yolo_detector](https://github.com/Yngchu/rs2_project/blob/main/src/yolo_detector.py).
