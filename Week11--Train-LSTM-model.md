@@ -61,6 +61,12 @@ model.add(Dense(20))
 model.compile(loss='mean_absolute_error', optimizer='adam', metrics=['accuracy'])
 model.summary()
 history = model.fit(x_train, y_train, epochs=500, validation_data=(x_test, y_test))
-
+```
 ***
 ### Results
+Using `plt.plot(history.history['loss'])` to show the result of model loss, and the loss is converted at 120 epochs.
+![](https://github.com/Yngchu/rs2_project/blob/main/images/loss.png)
+
+The following diagrams show the comparison between predicted results and actual results in 5 steps and 10 steps.
+
+![5 steps comparison](https://github.com/Yngchu/rs2_project/blob/main/images/5%20steps%20comparison.png)![5 steps comparison](https://github.com/Yngchu/rs2_project/blob/main/images/5%20steps%20comparison.png)
