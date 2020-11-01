@@ -1,6 +1,8 @@
 ### Package
 In the [image_2_ground.py](https://github.com/Yngchu/rs2_project/blob/main/src/image_2_ground.py), CSV package has been imported for saving the Duckiebot B trajectory as train data for LSTM.
 
+***
+
 ### Data
 In the [trajectory2.csv](https://github.com/Yngchu/rs2_project/blob/main/src/csv_file/trajectory2.csv) file, it contains two columns and the label of the first column is x another one is y.
 
@@ -14,6 +16,8 @@ In the [trajectory2.csv](https://github.com/Yngchu/rs2_project/blob/main/src/csv
 |32|-36.8306412563389|337.587234042553|
 
 The chart shows Duckiebot B is driving ahead to the left， and the x value is decreasing during the target turning left
+
+***
 
 ### write_csv function 
 ```python
