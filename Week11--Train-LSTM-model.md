@@ -70,3 +70,6 @@ Using `plt.plot(history.history['loss'])` to show the result of model loss, and 
 The following diagrams show the comparison between predicted results and actual results in 5 steps and 10 steps.
 
 ![5 steps comparison](https://github.com/Yngchu/rs2_project/blob/main/images/5%20steps%20comparison.png)![5 steps comparison](https://github.com/Yngchu/rs2_project/blob/main/images/5%20steps%20comparison.png)
+***
+### Save The Model And Weights
+`model.save('10step_lstm_model.h5')`
