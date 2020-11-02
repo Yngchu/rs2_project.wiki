@@ -65,10 +65,22 @@ history = model.fit(x_train, y_train, epochs=500, validation_data=(x_test, y_tes
 ***
 ### Results
 Using `plt.plot(history.history['loss'])` to show the result of model loss, and the loss is converted at 120 epochs.
+```python
+loss = plt.figure(2)
+plt.plot(history.history['loss'])
+plt.title('model loss')
+plt.ylabel('loss')
+plt.xlabel('epoch')
+plt.show()
+```
 ![](https://github.com/Yngchu/rs2_project/blob/main/images/loss.png)
 
 The following diagrams show the comparison between predicted results and actual results in 5 steps and 10 steps. The red points are predicted results and the green points are labels of testing data, the actual results.
-
+```python
+compare = plt.figure(1)
+plt.scatter(a_axis,b_axis,c='g')
+plt.scatter(a_r_axis,b_r_axis,c='r')
+```
 ![5 steps comparison](https://github.com/Yngchu/rs2_project/blob/main/images/5%20steps%20comparison.png)![](https://github.com/Yngchu/rs2_project/blob/main/images/10%20stpes%20comparison.png)
 ***
 ### Save The Model And Weights
