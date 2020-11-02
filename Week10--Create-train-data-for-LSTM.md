@@ -29,5 +29,5 @@ def write_csv(target_x,target_y):
 ```
 ***
 ### Plot Data
-The project has collected 6 different groups of data for training, 
+The project has collected 6 different groups of data for training, the first and the second groups of data are moving left of Duckiebot B, the third and the fourth groups of data are moving forward of Duckiebot B, and the fifth and the sixth groups of data are moving right of Duckiebot B
 ![](https://github.com/Yngchu/rs2_project/blob/main/images/dataset.png)
